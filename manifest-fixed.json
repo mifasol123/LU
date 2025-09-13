@@ -1,0 +1,13 @@
+{
+  "name": "CEX Exchange - 专业数字货币交易所",
+  "short_name": "CEX Exchange",
+  "description": "专业的数字货币交易平台，提供安全、快速的交易体验",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "zh-CN",
+  "categories": ["finance", "business"]
+}
